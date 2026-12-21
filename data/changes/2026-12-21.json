@@ -1,0 +1,11 @@
+{
+  "detected_on": "2026-12-21",
+  "generated_at": "2026-12-21T08:59:56+08:00",
+  "policies_scanned": 20,
+  "change_count": 0,
+  "high_significance_count": 0,
+  "failed_sources": [
+    "nfra-regulations"
+  ],
+  "changes": []
+}
